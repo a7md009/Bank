@@ -1,2 +1,2 @@
 # Bank
-Three-Tier Bank Application using C#
+Three-Tier Bank Application using C# Desktop Application
